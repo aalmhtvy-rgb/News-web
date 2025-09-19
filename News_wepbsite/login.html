@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css"> <!-- Font Awesome -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-light">
+
+  <div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card shadow-lg p-4" style="width: 400px;">
+      <h2 class="text-center mb-4">تسجيل الدخول</h2>
+      <form id="loginForm">
+        <div class="mb-3">
+          <label for="loginEmail" class="form-label">البريد الإلكتروني</label>
+          <input type="email" id="loginEmail" class="form-control" placeholder="example@email.com" required>
+        </div>
+        <div class="mb-3">
+          <label for="loginPassword" class="form-label">كلمة المرور</label>
+          <input type="password" id="loginPassword" class="form-control" placeholder="********" required minlength="6">
+        </div>
+        <button type="submit" class="btn btn-primary w-100">دخول</button>
+      </form>
+      <p class="text-center mt-3">ليس لديك حساب؟ <a href="register.html">إنشاء حساب</a></p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      let email = document.getElementById("loginEmail").value;
+      let password = document.getElementById("loginPassword").value;
+
+      if(email === "" || password === ""){
+        alert("الرجاء إدخال جميع الحقول");
+      } else if(password.length < 6){
+        alert("كلمة المرور يجب أن تكون 6 أحرف على الأقل");
+      } else {
+        alert("تم تسجيل الدخول بنجاح ✅");
+        // هنا ممكن تربطها بقاعدة بيانات أو صفحة أخرى
+      }
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+ 

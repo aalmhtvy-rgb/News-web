@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css"> <!-- Font Awesome -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">موقعي الإخباري</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="football.html"><i class="fas fa-futbol"></i> كرة القدم</a></li>
+          <li class="nav-item"><a class="nav-link" href="anime.html"><i class="fas fa-film"></i> أنمي</a></li>
+          <li class="nav-item"><a class="nav-link" href="tech.html"><i class="fas fa-laptop"></i> التقنية</a></li>
+          <li class="nav-item"><a class="nav-link" href="local.html"><i class="fas fa-home"></i> محلية</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html"><i class="fas fa-envelope"></i> تواصل معنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">دخول</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- عنوان الصفحة -->
+  <header class="text-center py-5 bg-light">
+    <h1>تواصل معنا</h1>
+    <p>يمكنك مراسلتنا عبر النموذج أو وسائل التواصل الاجتماعي</p>
+  </header>
+
+  <!-- نموذج تواصل -->
+  <div class="container my-5">
+    <form id="contactForm" class="bg-white p-4 shadow rounded">
+      <div class="mb-3">
+        <label for="name" class="form-label">الاسم</label>
+        <input type="text" id="name" class="form-control" placeholder="اكتب اسمك">
+      </div>
+      <div class="mb-3">
+        <label for="email" class="form-label">البريد الإلكتروني</label>
+        <input type="email" id="email" class="form-control" placeholder="example@email.com">
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">الرسالة</label>
+        <textarea id="message" rows="4" class="form-control" placeholder="اكتب رسالتك هنا"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">إرسال</button>
+    </form>
+  </div>
+
+  <!-- أيقونات تواصل -->
+  <div class="container text-center my-5">
+    <h3>تابعنا على</h3>
+    <div class="d-flex justify-content-center gap-4 mt-3">
+      <a href="#" class="text-success fs-2"><i class="fab fa-whatsapp"></i></a>
+      <a href="#" class="text-primary fs-2"><i class="fab fa-facebook"></i></a>
+      <a href="#" class="text-info fs-2"><i class="fab fa-twitter"></i></a>
+      <a href="#" class="text-danger fs-2"><i class="fab fa-instagram"></i></a>
+      <a href="mailto:info@email.com" class="text-dark fs-2"><i class="fas fa-envelope"></i></a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center p-3">
+    <p>© 2025 جميع الحقوق محفوظة</p>
+    <div class="container text-center my-5">
+      <h3>تابعنا على</h3>
+      <div class="d-flex justify-content-center gap-4 mt-3">
+        <a href="#" class="text-success fs-2"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="text-primary fs-2"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="text-info fs-2"><i class="fab fa-twitter"></i></a>
+        <a href="#" class="text-danger fs-2"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:info@email.com" class="text-dark fs-2"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>تواصل معنا - أخباري</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<!-- Navbar 
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="images/logo.png" alt="شعار" width="40" height="40"> أخباري
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav me-auto">
+          
+
+<li class="nav-item">
+  <a class="nav-link" href="football.html">
+    <i class="fas fa-futbol"></i> كرة القدم
+  </a>
+</li>
+<li class="nav-item">
+  <a class="nav-link" href="anime.html">
+    <i class="fas fa-film"></i> أنمي ومسلسلات
+  </a>
+</li>
+<li class="nav-item">
+  <a class="nav-link" href="tech.html">
+    <i class="fas fa-laptop"></i> التقنية
+  </a>
+</li>
+<li class="nav-item">
+  <a class="nav-link" href="local.html">
+    <i class="fas fa-home"></i> محلية
+  </a>
+</li>
+<li class="nav-item">
+  <a class="nav-link" href="contact.html">
+    <i class="fas fa-envelope"></i> تواصل معنا
+  </a>
+</li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+
+
+  <div class="container my-5">
+    <h2 class="mb-4">تواصل معنا</h2>
+    <form id="contactForm">
+      <div class="mb-3">
+        <label class="form-label">الاسم</label>
+        <input type="text" class="form-control" id="name" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">البريد الإلكتروني</label>
+        <input type="email" class="form-control" id="email" required>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">الرسالة</label>
+        <textarea class="form-control" id="message" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary">إرسال</button>
+    </form>
+  </div>
+
+
+
+
+
+
+  <!-- Footer -
+  <footer class="bg-dark text-white text-center p-3 mt-4">
+    جميع الحقوق محفوظة © 2025 - موقع أخباري
+  </footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
